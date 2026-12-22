@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">PrismVault</string>
+    <string name="nav_containers">Không gian</string>
+    <string name="nav_accounts">Accounts</string>
+    <string name="nav_vpngate">VPNGate</string>
+    <string name="nav_ai_shield">AI Panel</string>
+    <string name="vpn_notification_channel_name">PrismVault VPN Shield</string>
+    <string name="vpn_notification_channel_desc">Trạng thái kết nối đường hầm VPNGate cho các phân vùng container</string>
+    <string name="hero_banner_cd">Biểu ngữ kiến trúc phân vùng container PrismVault trên Galaxy S24 Ultra</string>
+    <string name="vpn_shield_cd">Minh họa nút chuyển tiếp bảo mật VPNGate</string>
+    <string name="work_profile_admin_label">PrismVault Work Profile</string>
+    <string name="work_profile_admin_desc">Cách ly thư mục dữ liệu, cache và phiên đăng nhập mạng xã hội qua Android Managed Profile</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "PrismVault",
+  "description": "Ứng dụng nhân bản mạng xã hội phân vùng container cô lập dữ liệu tích hợp VPNGate và Gemini AI tối ưu cho Samsung Galaxy S24 Ultra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
